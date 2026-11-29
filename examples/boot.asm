@@ -31,7 +31,7 @@ start:
         hlt
         jmp     .halt                   ; in case an NMI does
 
-msg:    db      "Hello from the boot sector!", 0
+msg:    db      "Hello, David Chincharashvili!", 0
 
         times   510 - ($ - $$) db 0     ; pad to byte 510
         dw      0xAA55                  ; boot signature: bytes 55 AA at offset 510
